@@ -2,7 +2,7 @@
 
 A concept prototype of how someone adds everyday money to a self-custodial Money Account that earns yield. It runs in code, not as a static mockup.
 
-**Live:** _add your Vercel link here_
+**Live:** [https://add-money-flow.vercel.app](https://add-money-flow.vercel.app)
 
 ## The problem
 
